@@ -1,0 +1,59 @@
+[
+  {
+    "id": "de-musica-ligera",
+    "title": "De Música Ligera",
+    "artist": "Soda Stereo",
+    "bpm": 96,
+    "label": "Fragmento pedagógico simplificado",
+    "notes": [
+      { "pitch": "A4", "startBeat": 0, "durationBeats": 1 },
+      { "pitch": "C5", "startBeat": 1, "durationBeats": 1 },
+      { "pitch": "D5", "startBeat": 2, "durationBeats": 1 },
+      { "pitch": "E5", "startBeat": 3, "durationBeats": 1.5 },
+      { "pitch": "D5", "startBeat": 4.5, "durationBeats": 0.5 },
+      { "pitch": "C5", "startBeat": 5, "durationBeats": 1 },
+      { "pitch": "A4", "startBeat": 6, "durationBeats": 1 },
+      { "pitch": "G4", "startBeat": 7, "durationBeats": 1 },
+      { "pitch": "A4", "startBeat": 8, "durationBeats": 2 }
+    ]
+  },
+  {
+    "id": "demoliendo-hoteles",
+    "title": "Demoliendo Hoteles",
+    "artist": "Charly García",
+    "bpm": 120,
+    "label": "Fragmento pedagógico simplificado",
+    "notes": [
+      { "pitch": "G4", "startBeat": 0, "durationBeats": 0.5 },
+      { "pitch": "G4", "startBeat": 0.5, "durationBeats": 0.5 },
+      { "pitch": "A4", "startBeat": 1, "durationBeats": 0.5 },
+      { "pitch": "C5", "startBeat": 1.5, "durationBeats": 0.5 },
+      { "pitch": "A4", "startBeat": 2, "durationBeats": 0.5 },
+      { "pitch": "G4", "startBeat": 2.5, "durationBeats": 0.5 },
+      { "pitch": "F4", "startBeat": 3, "durationBeats": 1 },
+      { "pitch": "E4", "startBeat": 4, "durationBeats": 0.5 },
+      { "pitch": "D4", "startBeat": 4.5, "durationBeats": 0.5 },
+      { "pitch": "E4", "startBeat": 5, "durationBeats": 1 },
+      { "pitch": "G4", "startBeat": 6, "durationBeats": 2 }
+    ]
+  },
+  {
+    "id": "el-amor-despues-del-amor",
+    "title": "El amor después del amor",
+    "artist": "Fito Páez",
+    "bpm": 84,
+    "label": "Fragmento pedagógico simplificado",
+    "notes": [
+      { "pitch": "C4", "startBeat": 0, "durationBeats": 1 },
+      { "pitch": "E4", "startBeat": 1, "durationBeats": 1 },
+      { "pitch": "G4", "startBeat": 2, "durationBeats": 1 },
+      { "pitch": "A4", "startBeat": 3, "durationBeats": 1.5 },
+      { "pitch": "G4", "startBeat": 4.5, "durationBeats": 0.5 },
+      { "pitch": "E4", "startBeat": 5, "durationBeats": 1 },
+      { "pitch": "D4", "startBeat": 6, "durationBeats": 1 },
+      { "pitch": "C4", "startBeat": 7, "durationBeats": 2 },
+      { "pitch": "D4", "startBeat": 9, "durationBeats": 1 },
+      { "pitch": "E4", "startBeat": 10, "durationBeats": 2 }
+    ]
+  }
+]
